@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Luxe - Fine Jewellery & Diamond Store",
+  "description": "A luxury jewellery e-commerce platform with comprehensive backend, gold rate calculator, and secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

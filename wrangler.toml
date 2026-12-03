@@ -1,0 +1,8 @@
+name = "aurelia-luxe-jewellery"
+compatibility_date = "2026-12-02"
+
+[site]
+bucket = "dist"
+
+[build]
+command = "npm run build"
